@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: grey;
+    height: 100vh;
+    width: 100%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navbar {
+    height: 80px;
+    width: 99%;
+    background: #000;
+}
+.navbar .nav-links{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    text-underline-offset: none;
+    color: aliceblue;
+    gap: 70px;
+    padding: 25px 60px 0px 490px ;
+
+}
+.box1{
+    margin: 70px 180px 0px 480px ; 
+    display: flex;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    align-items: center;
+    width: 450px;
+    height: 430px;
+    background-color: blue;
+}
+.box1 p{
+    border: 2px solid black; 
+    padding: 10px; 
+    display: inline-block;
+    border-radius: 8px;
+}
+.box1 button {
+    margin-top: 240px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 15px 40px;
+    display: inline-block;
+    border-radius: 100px;
+    transition: all .2s;
+    position: absolute;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    border: none;
+}
+
+.box1 button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.box1 button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.box1 button -white {
+    background-color: blue;
+    color: #777;
+}
+
+.box1 button::after {
+    content: "";
+    display: inline-block;
+    height: 100%;
+    width: 100%;
+    border-radius: 100px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: all .4s;
+}
+
+.box1 button::after {
+    background-color: #fff;
+}
+
+.box1 button:hover::after {
+    transform: scaleX(1.4) scaleY(1.6);
+    opacity: 0;
+}
+
+.box1 button -animated {
+    animation: moveInBottom 5s ease-out;
+    animation-fill-mode: backwards;
+}
